@@ -31,18 +31,37 @@ void shift_right() {
     (void)shifted;
 }
 
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
+void count_zeros() {
+    int n = 102030;
+    int zeros = 0;
+    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
+    (void)zeros;
+}
+
 extern "C" int bright_beacon();
-extern "C" void subtle_summit();
-extern "C" void lucid_harbor();
-extern "C" void silver_signal();
+extern "C" void verdant_fjord();
+extern "C" void misty_harbor();
+extern "C" void frost_crescent();
+extern "C" void swift_lantern();
 
 int main() {
     sum_odds();
     average_values();
     swap_values();
     shift_right();
-    subtle_summit();
-    lucid_harbor();
-    silver_signal();
+    collect_triples();
+    count_zeros();
+    verdant_fjord();
+    misty_harbor();
+    frost_crescent();
+    swift_lantern();
     return bright_beacon();
 }
